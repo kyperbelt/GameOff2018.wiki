@@ -10,4 +10,15 @@ Main form is a demon with angel wings tucked in. In this demon form you:
 
 - Walk, medium speed
 - Your main attack when you push the attack button is a melee, short range attack - your demon claw.
+- Your special ability is (need good idea) a flame up attack where you burn and injure all near you, but take a small amount of damage yourself- mid cool down after use
+- ??Do we add a dash?
+- You can switch to an angel anytime
+
+Angel form
+
+- fly, quicker
+- take 2x damage though as compared to demon form when hit by enemy
+- main weapon is projectile (flaming halos?) - mid range, but these do half the damage of the demon claw.
+- special ability is a angel shield- protects you from everything for 3 seconds or so - long cool down after use
+- is there a dash still?
 
