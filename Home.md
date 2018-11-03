@@ -21,8 +21,9 @@ Angel Form:
 - fly, quicker
 - take 2x damage though as compared to demon form when hit by enemy
 - main weapon is projectile (flaming halos?) - mid range, but these do half the damage of the demon claw.
+- strafe and repeat fire by holding down fire button (means when change direction, fire continues in last direction until you release fire and re-press)
 - special ability is an angel shield- protects you from everything for 3 seconds or so - long cool down after use
-- is there a dash still?
+- is there a dash still? or what is the angel equivalent while flying, a swoop?
 - cool down before you can switch back to demon
 
 
