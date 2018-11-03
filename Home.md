@@ -26,13 +26,13 @@ Angel Form:
 - cool down before you can switch back to demon
 
 
-Trap Ideas upon entering room:
+##Trap Ideas upon entering room:
 
-Enemy ideas:
+##Enemy ideas:
 
-Boss:
+##Boss:
 
-Collectibles/Puzzles:
+##Collectibles/Puzzles:
 
 
 
