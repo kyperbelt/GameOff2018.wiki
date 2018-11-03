@@ -67,6 +67,9 @@ Two ideas:
 - Improve Range
 - Improve speed of weapon
 - Do we want collectibles that also do bad things, so you learn as you play more what to leave and what to take?
+- Chests that take keys and have collectibles in them
+- Keys for doors and chests - do we have better 'virtual' idea than a key
+
 
 
 
