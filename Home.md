@@ -47,8 +47,18 @@ A few thoughts on style- I like the idea of big words popping up somewhere infor
 
 ##Enemy ideas:
 - Swarm enemy from trap above - but really only use these in that trap - or could re-use just in small numbers as a general enemy which is good for re-use! Small, like 10% the size of the character, can fly. Do a small amount of damage to player on contact.
-- 
+- Demon
+- Preta - Like this idea- loosely translates to Hungry Ghost - https://en.wikipedia.org/wiki/Preta - wicked people cursed to eternity, craving embarassing things, could have different Preta's in the dungeon, a bit zombie/ghost like, chasing you - this ones maybe could fly over gaps - no shooting more a larger sort of chase enemy maybe
+- Cyclops- maybe shoots at you out of eye
+- Hellhound - dogs that walk around, when get close enough to you, hone in and lunge, then run away, etc. repeat
+- Could also come up along the art style you mentioned Chad making up some more interesting "Hybrid" enemies, where every enemy is a Hybrid between two things. Gross/weird mashups.
+- In general need a mix of flying vs. walking, shooting vs. melee type attacks, and some unique movemement patterns so just need some variety. In the end I think we need to be cautious here and not have too many- short game, let's do quality enemies with interesting attacks/movements vs. quantity!
+
 ##Boss:
+
+Two ideas:
+- Devil
+- Cerberus (two headed dog, guards leaving hell generally)
 
 ##Collectibles/Puzzles:
 - Health - so like hearts
