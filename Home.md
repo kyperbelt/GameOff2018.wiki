@@ -29,6 +29,8 @@ Angel Form:
 
 ##Trap Ideas upon entering room:
 
+These are a bunch of ideas- I suggest (like enemies) - we pick only a few and do them well rather than a lot.
+
 Two types of traps, those that trigger immediately upon entering room, and those that trigger by touching or attacking something. So every idea here could conceivably be triggered immediately on entering, or by some player action (most likely attacking something/tile, or moving over a tile/area)
 
 A few thoughts on style- I like the idea of big words popping up somewhere informing the player of what is happening. "Flame Trap!", or "Timer Started!" (and then a countdown in top right of HUD or something).
