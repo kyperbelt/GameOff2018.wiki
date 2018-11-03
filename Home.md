@@ -29,11 +29,34 @@ Angel Form:
 
 ##Trap Ideas upon entering room:
 
-##Enemy ideas:
+Two types of traps, those that trigger immediately upon entering room, and those that trigger by touching or attacking something. So every idea here could conceivably be triggered immediately on entering, or by some player action (most likely attacking something/tile, or moving over a tile/area)
 
+A few thoughts on style- I like the idea of big words popping up somewhere informing the player of what is happening. "Flame Trap!", or "Timer Started!" (and then a countdown in top right of HUD or something).
+
+- Fire fills entire room, relatively quickly, starting in the center, does medium damage.
+- Maybe another is a slow 'poison gas' leak- so it moves slowly and slowly fills up room, does minor damage, every x seconds though when in it- so means you need to fight and get out of room fast as well. Maybe respects walls though, so could be used within smaller areas as well within a 'room'
+- Variation on the above is timer starts upon entering room (30 seconds, or 60 seconds- something like that), and if you haven't killed everything (which opens the doors), and left the room before the timer ends, then the trap above goes off.
+- Some kind of swarm thing released- basically a spawn point that upon triggering the trap spawns a crazy amount of small, swarming enemies (bots or something virtual hell theme), and they all swarm around you. Angel can't out fly them, no way to really fight them, have to use Flame Up ability of your demon character to save yourself.
+- Pre-defined areas in the room disappear, crumble- so gives you a second or so crumbling animation and sound effect so you have to quickly switch to angel to save yourself from instant death.
+- Flame/Fire/Laser/Something - blasts across the room and moves either left to right, or top to bottom - could have variations being full size of room, others partial so need to escape it's path or use angel shield. Maybe some bounce and keep going for ever unless you destroy 'mechanism' or controller, or something. So timing important.
+- Variation of above where it maybe goes in a circle path around and outer area, with an inner area safe so you have to time things. IMagine a room design with sort of an outer area of 4 to 8 tiles all around the outside by the wall, and then some pattern/walls inside - the trap would move around the perimeter.
+- Freeze Trap - you set this trap off, not usually a room triggered one, and your character moves slow for x seconds or something
+- Block Weapons Trap- like above, but can't fire or melee for x seconds. Maybe both of these types of traps or "Viruses" in the Virtual Hell screwing with your programming
+- Teleport Trap - teleports you out of this room to another room instantly
+- Door Lock Trap - we have to decide if we use this like a trap (or paired with other traps) so it locks all door exits until all enemies defeated- forcing you to fight and not being able to say switch to angel and fly fast and get out. One option is this is just how every room is and in general we design the game with a smaller room count as you have to complete almost every room. Other option is more rooms, and place rooms like this randomly, so you do have the choice in some rooms, to just get out of there fast.
+
+##Enemy ideas:
+- Swarm enemy from trap above - but really only use these in that trap - or could re-use just in small numbers as a general enemy which is good for re-use! Small, like 10% the size of the character, can fly. Do a small amount of damage to player on contact.
+- 
 ##Boss:
 
 ##Collectibles/Puzzles:
+- Health - so like hearts
+- Grow Max Health power ups- allows you to get more hearts idea
+- Improve Damage
+- Improve Range
+- Improve speed of weapon
+- Do we want collectibles that also do bad things, so you learn as you play more what to leave and what to take?
 
 
 
