@@ -12,6 +12,8 @@ Game opening is a short intro/cut scene of your character's back story - offspri
 
 Text with heaven above and hell below sort of on screen- There is a war...between heaven and hell...and one hybrid angel/demon soldier is prophesized to end it and free humanity and the lost souls.
 
+One idea for winning scene is you see heaven and hell both imploding and a rush of Preta/Souls fleeing both....then world goes grey or dark indicating it's changed forever...then game restarts
+
 ## Character
 
 Main form is a demon with angel wings tucked in.
