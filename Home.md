@@ -41,6 +41,7 @@ Angel Form:
 ##Trap Ideas upon entering room:
 
 These are a bunch of ideas- I suggest (like enemies) - we pick only a few and do them well rather than a lot.
+I'd recommend we prioritize them based on what we like, have an even split between more 'angel' type traps, and more 'hell' like traps, then plan to do only 4 to 6 traps with the trigger variations (so variations get us most bang for the buck)
 
 Two types of traps, those that trigger immediately upon entering room, and those that trigger by touching or attacking something. So every idea here could conceivably be triggered immediately on entering, or by some player action (most likely attacking something/tile, or moving over a tile/area)
 
