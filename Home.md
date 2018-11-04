@@ -2,11 +2,21 @@
 
 ## Quick Summary
 
-Game is top down style rogue like crawler. You are a hybrid demon/angel soldier fighting in a war to end Virtual Hells. You crawl through a series of procedurally generated rooms, deal with enemies, traps, use your angel and demon special abilities and attacks to reach the final boss, defeat it to win the war and end virtual hells. However after defeating the boss, something glitches, and a rebooting screen appears...and you restart - trapped forever in a Virtual Hell fighting.
+Game is top down style rogue like crawler. You are a prophesied hybrid angel/demon - an Arkosios - a fallen angel not accepted by heaven or hell, with the power to end the battle between heaven and hell, a battle neither "god" nor "the devil" want to end. You are infiltrating some 'place (tbd)' to retrieve a 'relic (tbd)' that with it will destroy heaven and hell, ending the battle for souls and freeing humans from their secondary involvement in this. Both demons and angels are fighting you as neither side wants you to accomplish this.
+
+You win the game by defeating the final boss(es) and retrieving the relic.
+
+Game should ramp up in difficulty quickly. Maybe we'll have an easy, and a hard mode (change damage your weapon does, and max HP your character starts with- something relatively simple).
+
+Game opening is a shot intro/cut scene of your character's back story - offspring of an arc angel and some 'hell'/demon thing - and intro to prophecy. One random thought below:
+
+Text with heaven above and hell below sort of on screen- There is a war...between heaven and hell...and one hybrid angel/demon soldier is prophesized to end it and free humanity and the lost souls.
 
 ## Character
 
 Main form is a demon with angel wings tucked in.
+
+You start out at level 1. You collect Preta (souls) from Demons and Angels as you kill them to gain "XP"/power up your level. A certain amount gets you to level 2, and then to level 3. As you level up, your weapons improve (faster, more range, possibly more damage). From a game design what is important is generally every couple of rooms you level up, so the later levels are harder but you're weapon is better.
 
 Demon Form:
 
@@ -26,14 +36,13 @@ Angel Form:
 - is there a dash still? or what is the angel equivalent while flying, a swoop?
 - cool down before you can switch back to demon
 
-
 ##Trap Ideas upon entering room:
 
 These are a bunch of ideas- I suggest (like enemies) - we pick only a few and do them well rather than a lot.
 
 Two types of traps, those that trigger immediately upon entering room, and those that trigger by touching or attacking something. So every idea here could conceivably be triggered immediately on entering, or by some player action (most likely attacking something/tile, or moving over a tile/area)
 
-A few thoughts on style- I like the idea of big words popping up somewhere informing the player of what is happening. "Flame Trap!", or "Timer Started!" (and then a countdown in top right of HUD or something).
+A few thoughts on style- I like the idea of big words popping up somewhere informing the player of what is happening. "Flame Trap!", or "Timer Started!" (and then a countdown in top right of HUD or beside some piece of the trap or something).
 
 - Fire fills entire room, relatively quickly, starting in the center, does medium damage.
 - Maybe another is a slow 'poison gas' leak- so it moves slowly and slowly fills up room, does minor damage, every x seconds though when in it- so means you need to fight and get out of room fast as well. Maybe respects walls though, so could be used within smaller areas as well within a 'room'
@@ -45,32 +54,43 @@ A few thoughts on style- I like the idea of big words popping up somewhere infor
 - Freeze Trap - you set this trap off, not usually a room triggered one, and your character moves slow for x seconds or something
 - Block Weapons Trap- like above, but can't fire or melee for x seconds. Maybe both of these types of traps or "Viruses" in the Virtual Hell screwing with your programming
 - Teleport Trap - teleports you out of this room to another room instantly
+- Angel Fire Trap - white light blasts the room and is permanent only injuring demon forms- forces you to play the level as an angel
+- Hell Fire Trap - red fire fills the room and is permanent only injuring angel forms - forces you to play the level as a demon - must look very different from any other type of fire or trap used though if go this route
+
 - Door Lock Trap - we have to decide if we use this like a trap (or paired with other traps) so it locks all door exits until all enemies defeated- forcing you to fight and not being able to say switch to angel and fly fast and get out. One option is this is just how every room is and in general we design the game with a smaller room count as you have to complete almost every room. Other option is more rooms, and place rooms like this randomly, so you do have the choice in some rooms, to just get out of there fast.
 
 ##Enemy ideas:
 - Swarm enemy from trap above - but really only use these in that trap - or could re-use just in small numbers as a general enemy which is good for re-use! Small, like 10% the size of the character, can fly. Do a small amount of damage to player on contact.
-- Demon
-- Preta - Like this idea- loosely translates to Hungry Ghost - https://en.wikipedia.org/wiki/Preta - wicked people cursed to eternity, craving embarassing things, could have different Preta's in the dungeon, a bit zombie/ghost like, chasing you - this ones maybe could fly over gaps - no shooting more a larger sort of chase enemy maybe
+- Demon - melee attack
 - Cyclops- maybe shoots at you out of eye
 - Hellhound - dogs that walk around, when get close enough to you, hone in and lunge, then run away, etc. repeat
-- Could also come up along the art style you mentioned Chad making up some more interesting "Hybrid" enemies, where every enemy is a Hybrid between two things. Gross/weird mashups.
-- In general need a mix of flying vs. walking, shooting vs. melee type attacks, and some unique movemement patterns so just need some variety. In the end I think we need to be cautious here and not have too many- short game, let's do quality enemies with interesting attacks/movements vs. quantity!
+- Cherub with a flaming sword (heavenly enemy)
+- Seraphim - high order of angels, report to Gabriel
+- Arc Angels - powerful angels - some kind of projectile attack, and a melee attack when close?
+
+- Crosses - maybe anything angelic near it get injured - what could be the reverse (less an enemy, just an object that can do damage)
+- Sigil - damages you in angel form- just like a cross, has a radius - something like a pentagram
+
+
+- In general need a mix of flying vs. walking, shooting vs. melee type attacks, and some unique movement patterns so just need some variety. In the end I think we need to be cautious here and not have too many- short game, let's do quality enemies with interesting attacks/movements vs. quantity!
 
 ##Boss:
 
 Two ideas:
-- Devil
-- Cerberus (two headed dog, guards leaving hell generally)
 
-##Collectibles/Puzzles:
+I think there should be an angel mini-boss in a room near the end, then a final 'demon' boss guarding the relic.
+
+- Devil / Lucifer
+- Cerberus (two headed dog, guards leaving hell generally)
+- Specific Arc Angel like Gabriel or Michael (I don't know much christian stuff on angels, so open to suggestions!) - maybe we use same animations/graphics, but we can here have two variations where it's one or the other, and there is just some slight differences in attack pattern - something simple to add a bit of replay-ability
+
+##Collectibles/Puzzles
+
 - Health - so like hearts
 - Grow Max Health power ups- allows you to get more hearts idea
-- Improve Damage
-- Improve Range
-- Improve speed of weapon
 - Do we want collectibles that also do bad things, so you learn as you play more what to leave and what to take?
 - Chests that take keys and have collectibles in them
-- Keys for doors and chests - do we have better 'virtual' idea than a key
+- Keys for doors and chests - do we have better idea than a key
 
 
 
