@@ -6,7 +6,7 @@ Game is top down style rogue like crawler. You are a prophesied hybrid angel/dem
 
 You win the game by defeating the final boss(es) and retrieving the relic.
 
-Game should ramp up in difficulty quickly. Maybe we'll have an easy, and a hard mode (change damage your weapon does, and max HP your character starts with- something relatively simple). With the game being randomly generated rooms (from some templates with variations) I think it should have the feel that to win you need skill, but also a good run, where some things go your way.
+Game should ramp up in difficulty quickly. Maybe we'll have an easy, and a hard mode (change damage your weapon does, and max HP your character starts with- something relatively simple). With the game being randomly generated rooms (from some templates with variations) I think it should have the feel that to win you need skill, but also a good run, where some things go your way. Target is like a 15-20 minute run max to win the game.
 
 Game opening is a short intro/cut scene of your character's back story - offspring of an arc angel and some 'hell'/demon thing - and intro to prophecy. One random thought below:
 
