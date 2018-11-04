@@ -8,7 +8,7 @@ You win the game by defeating the final boss(es) and retrieving the relic.
 
 Game should ramp up in difficulty quickly. Maybe we'll have an easy, and a hard mode (change damage your weapon does, and max HP your character starts with- something relatively simple).
 
-Game opening is a shot intro/cut scene of your character's back story - offspring of an arc angel and some 'hell'/demon thing - and intro to prophecy. One random thought below:
+Game opening is a short intro/cut scene of your character's back story - offspring of an arc angel and some 'hell'/demon thing - and intro to prophecy. One random thought below:
 
 Text with heaven above and hell below sort of on screen- There is a war...between heaven and hell...and one hybrid angel/demon soldier is prophesized to end it and free humanity and the lost souls.
 
