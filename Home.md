@@ -38,7 +38,7 @@ Angel Form:
 - is there a dash still? or what is the angel equivalent while flying, a swoop?
 - cool down before you can switch back to demon
 
-##Trap Ideas upon entering room:
+## Trap Ideas upon entering room:
 
 These are a bunch of ideas- I suggest (like enemies) - we pick only a few and do them well rather than a lot.
 I'd recommend we prioritize them based on what we like, have an even split between more 'angel' type traps, and more 'hell' like traps, then plan to do only 4 to 6 traps with the trigger variations (so variations get us most bang for the buck)
@@ -62,7 +62,7 @@ A few thoughts on style- I like the idea of big words popping up somewhere infor
 
 - Door Lock Trap - we have to decide if we use this like a trap (or paired with other traps) so it locks all door exits until all enemies defeated- forcing you to fight and not being able to say switch to angel and fly fast and get out. One option is this is just how every room is and in general we design the game with a smaller room count as you have to complete almost every room. Other option is more rooms, and place rooms like this randomly, so you do have the choice in some rooms, to just get out of there fast.
 
-##Enemy List
+## Enemy List
 - Hell: Small Worm- random direction choices, hurts you on contact, quicker than big worm, less HP than big worm
 - DONE: Hell: Big Worm - same movement as Small Worm, just larger in size, more HP, and moves a bit slower than small worm
 - DONE: Hell: Scorpion thing- same movement as worm, but with the odd pause, and occasionally when near player hones in on player for a few seconds before moving off. Quick.
@@ -73,7 +73,7 @@ A few thoughts on style- I like the idea of big words popping up somewhere infor
 - Heaven: Arc Angel (Gabriel) - mini boss - like player angel- different colors, flys, attacks with halos
 - DONE: Demon Spider Boss
 
-###Brainstorming
+### Brainstorming
 - Swarm enemy from trap above - but really only use these in that trap - or could re-use just in small numbers as a general enemy which is good for re-use! Small, like 10% the size of the character, can fly. Do a small amount of damage to player on contact.
 - Demon - melee attack
 - Cyclops- maybe shoots at you out of eye
