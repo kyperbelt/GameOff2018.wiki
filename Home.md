@@ -62,7 +62,18 @@ A few thoughts on style- I like the idea of big words popping up somewhere infor
 
 - Door Lock Trap - we have to decide if we use this like a trap (or paired with other traps) so it locks all door exits until all enemies defeated- forcing you to fight and not being able to say switch to angel and fly fast and get out. One option is this is just how every room is and in general we design the game with a smaller room count as you have to complete almost every room. Other option is more rooms, and place rooms like this randomly, so you do have the choice in some rooms, to just get out of there fast.
 
-##Enemy ideas:
+##Enemy List
+- Hell: Small Worm- random direction choices, hurts you on contact, quicker than big worm, less HP than big worm
+- DONE: Hell: Big Worm - same movement as Small Worm, just larger in size, more HP, and moves a bit slower than small worm
+- DONE: Hell: Scorpion thing- same movement as worm, but with the odd pause, and occasionally when near player hones in on player for a few seconds before moving off. Quick.
+- Hell: Some kind of hell based enemy that attacks player - either Cyclops that shoots out of eye, or maybe a demon of some kind that attacks with fists..
+- Swarm Enemy - some kind of small flying enemy, tends to be in little (or big) swarms of them - chase and hone in on player and surround player
+- Heaven based enemy of some kind that shoots at player, maybe a smaller different color angel? to keep it simple (Seraphim)
+- Heaven based enemy of some kind- maybe a Cherub with flaming sword - so a close range attack
+- Heaven: Arc Angel (Gabriel) - mini boss - like player angel- different colors, flys, attacks with halos
+- DONE: Demon Spider Boss
+
+###Brainstorming
 - Swarm enemy from trap above - but really only use these in that trap - or could re-use just in small numbers as a general enemy which is good for re-use! Small, like 10% the size of the character, can fly. Do a small amount of damage to player on contact.
 - Demon - melee attack
 - Cyclops- maybe shoots at you out of eye
