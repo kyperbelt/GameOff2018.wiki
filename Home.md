@@ -65,9 +65,8 @@ A few thoughts on style- I like the idea of big words popping up somewhere infor
 ## Enemy List
 - Hell: Small Worm- random direction choices, hurts you on contact, quicker than big worm, less HP than big worm
 - DONE: Hell: Big Worm - same movement as Small Worm, just larger in size, more HP, and moves a bit slower than small worm
-- DONE: Hell: Scorpion thing- same movement as worm, but with the odd pause, and occasionally when near player hones in on player for a few seconds before moving off. Quick.
+- DONE: Hell: Flying Scorpion- flying enemy, just moves in small area slowly unless player in range, then hones in bites, and backs away again. Also can be used in swarms and hone in on player - 3 color variants- maybe we'll adjust size two, so littlest ones are used in swarms, mid size are faster but less HP and damage, and biggest ones are slower, but more HP and damage
 - Hell: Some kind of hell based enemy that attacks player - either Cyclops that shoots out of eye, or maybe a demon of some kind that attacks with fists..
-- Swarm Enemy - some kind of small flying enemy, tends to be in little (or big) swarms of them - chase and hone in on player and surround player
 - Heaven based enemy of some kind that shoots at player, maybe a smaller different color angel? to keep it simple (Seraphim)
 - Heaven based enemy of some kind- maybe a Cherub with flaming sword - so a close range attack
 - Heaven: Arc Angel (Gabriel) - mini boss - like player angel- different colors, flys, attacks with halos
