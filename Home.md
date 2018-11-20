@@ -68,7 +68,7 @@ A few thoughts on style- I like the idea of big words popping up somewhere infor
 - DONE: Hell: Flying Scorpion- flying enemy, just moves in small area slowly unless player in range, then hones in bites, and backs away again. Also can be used in swarms and hone in on player - 3 color variants- maybe we'll adjust size two, so littlest ones are used in swarms, mid size are faster but less HP and damage, and biggest ones are slower, but more HP and damage
 - Hell: Some kind of hell based enemy that attacks player - either Cyclops that shoots out of eye, or maybe a demon of some kind that attacks with fists..
 - Heaven based enemy of some kind that shoots at player, maybe a smaller different color angel? to keep it simple (Seraphim)
-- Heaven based enemy of some kind- maybe a Cherub with flaming sword - so a close range attack
+- DONE: Heaven - Cherub - shoots weapon out of hands at you periodically
 - Heaven: Arc Angel (Gabriel) - mini boss - like player angel- different colors, flys, attacks with halos
 - DONE: Demon Spider Boss
 
